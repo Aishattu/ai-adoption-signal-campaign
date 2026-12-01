@@ -38,7 +38,8 @@ The emails go to the go-to-market leader at each AI governance company on the ta
 | The why | One line on why it matters: a company that just rolled out AI now has someone worrying about what that AI can see |
 | 3 leads | For each company: what they rolled out and when, the decision maker's name, title and verified email, and the news link |
 | How they were found | A short line on the agent that finds these every day, plus one more signal it could track for them (companies hiring for AI roles) |
-| Ask | A 15-minute call |
+| The offer | We can build campaigns like this for them. AI adoption news is just one play. The same system can watch for other signals that matter to their target audience |
+| Ask | Are they open to a 15-minute call about building more campaigns like this to reach their target audience? |
 
 The leads are the same for every recipient in a run. Only the name, the opener and the company name change. Before an email is marked ready, the recipient is checked: are they still in the role, is the email valid, and is the company still independent. Each row gets a send status (`READY` or `DO NOT SEND` with the reason), so nothing goes out twice or to the wrong company.
 
