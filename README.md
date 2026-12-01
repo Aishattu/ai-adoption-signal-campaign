@@ -27,6 +27,35 @@ Those leads then become the outreach. Each AI governance company on the target l
 
 `run.py` runs steps 1 to 4 in order and stops if any step fails, so it can run on a daily schedule.
 
+## How the emails are drafted
+
+The emails go to the go-to-market leader at each AI governance company on the target list (the CRO, the head of GTM, or the CEO at smaller teams). Each one is built from the same parts:
+
+| Part | What it does |
+|---|---|
+| Subject | "3 companies rolling out AI this month". Says what's inside, no hype |
+| Opener | A personal line only when there's a real reason, like congratulating a CRO who just joined. Otherwise it starts straight with the leads |
+| The why | One line on why it matters: a company that just rolled out AI now has someone worrying about what that AI can see |
+| 3 leads | For each company: what they rolled out and when, the decision maker's name, title and verified email, and the news link |
+| How they were found | A short line on the agent that finds these every day, plus one more signal it could track for them (companies hiring for AI roles) |
+| Ask | A 15-minute call |
+
+The leads are the same for every recipient in a run. Only the name, the opener and the company name change. Before an email is marked ready, the recipient is checked: are they still in the role, is the email valid, and is the company still independent. Each row gets a send status (`READY` or `DO NOT SEND` with the reason), so nothing goes out twice or to the wrong company.
+
+## Handover to SDRs
+
+The email is written so the leads can go straight to the recipient's SDR team with no extra research. Each lead already answers the questions an SDR would ask before reaching out:
+
+| SDR question | Answered by |
+|---|---|
+| Why this company, why now? | The rollout summary and date |
+| Is it real? | The link to the original news story |
+| Who do I contact? | The decision maker, checked as still in the role |
+| How do I reach them? | A verified email that came back valid |
+| What do I open with? | The rollout itself. The first line writes itself from the news |
+
+A full run is saved as a CSV with all of these as columns, so an SDR team can load it into their CRM or sequencer as a list.
+
 ## Sources
 
 | Type | Sites |
